@@ -1,0 +1,63 @@
+{
+  "app_name": "Outreach OS",
+  "environment": "local",
+  "default_campaign": "Primary Outreach",
+  "paths": {
+    "database": "data/outreach.sqlite",
+    "imports_dir": "data/imports",
+    "exports_dir": "data/exports",
+    "backup_dir": "data/backups",
+    "logs_dir": "logs",
+    "reports_dir": "reports",
+    "templates_dir": "templates",
+    "assets_dir": "assets"
+  },
+  "reminders": {
+    "default_followup_days": 2,
+    "timezone": "Asia/Kolkata",
+    "working_hours_start": "09:30",
+    "working_hours_end": "18:30",
+    "business_days_only": true,
+    "holidays": []
+  },
+  "ai": {
+    "provider": "manual",
+    "model": "manual-review",
+    "prompt_root": "templates/prompts",
+    "prompt_version": "v1",
+    "request_timeout_seconds": 20,
+    "temperature": 0.2,
+    "max_output_tokens": 700,
+    "openai_api_key_env": "OPENAI_API_KEY",
+    "anthropic_api_key_env": "ANTHROPIC_API_KEY",
+    "gemini_api_key_env": "GEMINI_API_KEY",
+    "groq_api_key_env": "GROQ_API_KEY",
+    "openai_base_url": "https://api.openai.com/v1",
+    "anthropic_base_url": "https://api.anthropic.com/v1",
+    "gemini_base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "groq_base_url": "https://api.groq.com/openai/v1",
+    "ollama_base_url": "http://localhost:11434"
+  },
+  "browser": {
+    "command": "",
+    "clipboard_command": "",
+    "allow_url_open": true,
+    "allow_clipboard_copy": true
+  },
+  "intelligence": {
+    "today_threshold": 90,
+    "tomorrow_threshold": 80,
+    "later_threshold": 60,
+    "preferred_industries": [
+      "Food & Beverage",
+      "Health & Wellness",
+      "Beauty"
+    ],
+    "contactability_weight": 20,
+    "research_depth_weight": 18,
+    "opportunity_weight": 25,
+    "execution_weight": 17,
+    "fit_weight": 10,
+    "confidence_weight": 10
+  }
+}

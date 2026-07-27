@@ -1,0 +1,4 @@
+Hi {founder_name},
+
+I spent time reviewing {brand_name}. I noticed {observation}.
+I have one idea that could help improve {focus_area}. Happy to share it if useful.

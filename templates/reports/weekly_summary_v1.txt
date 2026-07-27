@@ -1,0 +1,5 @@
+Weekly Summary
+- Prepared: {prepared_count}
+- Sent: {sent_count}
+- Replies: {reply_count}
+- Meetings: {meeting_count}

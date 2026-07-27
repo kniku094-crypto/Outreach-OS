@@ -1,0 +1,2 @@
+# Outreach OS v0.1 uses the Python 3.14 standard library only.
+# Add provider-specific SDKs here when the AI layer is integrated.

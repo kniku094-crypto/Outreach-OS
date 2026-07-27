@@ -1,0 +1,6 @@
+Subject: Quick idea for {brand_name}
+
+Hi {founder_name},
+
+I reviewed {brand_name} and spotted {observation}. I put together one actionable recommendation.
+If you're open, I can send it over.

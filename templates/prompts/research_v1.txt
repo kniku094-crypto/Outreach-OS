@@ -1,0 +1,2 @@
+Research the public website and summarize the brand, products, pricing, and positioning.
+Return concise findings and mention uncertainties explicitly.
